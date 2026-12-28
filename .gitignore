@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+.env*
+
+# personal backups & private keys
+*backup*.json
+together-stronger-backup-*.json
+*.key
